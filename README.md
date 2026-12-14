@@ -1,5 +1,5 @@
 # 💫 About Me:
-Currently I am working on implementing quantitative trading strategies using Deep Learning<br>
+Motivated and hardworking individual solving problems using automation and Artificial Intelligence<br>
 
 
 # 💻 Tech Stack:
