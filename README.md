@@ -1,6 +1,6 @@
 # Amish Nair
 
-I’m a **Python backend engineer** in Bhopal, India. I build software for testing trading strategies and extracting data from financial reports.
+I’m a **Python backend engineer** in India. I build software for testing trading strategies and extracting data from financial reports.
 
 At PickMyTrade, I built the website and backend for [Tradelyze](https://tradelyze.io/). I used RabbitMQ and Python workers to run long backtests on Linux and stream progress back to the app. PickMyTrade also licensed my Pine Script backtester.
 
