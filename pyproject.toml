@@ -1,0 +1,21 @@
+[build-system]
+requires = ["setuptools>=77"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "docai-verify"
+version = "0.1.0"
+description = "Check values and cell placement in tables extracted from digital PDFs"
+readme = "README.md"
+requires-python = ">=3.10"
+license = "Apache-2.0"
+license-files = ["LICENSE"]
+authors = [{ name = "Amish Nair" }]
+dependencies = []
+keywords = ["document-ai", "tables", "pdf", "validation"]
+
+[project.scripts]
+docai-verify = "docai_verify.cli:main"
+
+[tool.setuptools]
+packages = ["docai_verify"]
