@@ -2,6 +2,17 @@
 
 I built Doc AI for a common accounting task. Someone has to turn tables in a financial report into a spreadsheet, then check whether every amount sits under the right heading. My Python application pairs the original table with the extracted grid and highlights cells that need review.
 
+## Run the open-source verifier
+
+I released the [Python verifier](https://github.com/AMISH2305/AMISH2305/tree/doc-ai-verifier) under Apache 2.0. Try the example locally with Python 3.10 or newer. It uses the standard library and synthetic data.
+
+```sh
+git clone --single-branch --branch doc-ai-verifier https://github.com/AMISH2305/AMISH2305.git Doc-AI
+cd Doc-AI
+python3 -m docai_verify examples/swapped.json
+python3 -m unittest discover -s tests
+```
+
 ## One failure a transcription score misses
 
 ![A synthetic financial statement with 42,000 and 57,000 in the costs row. The extraction reverses the years and both cells are flagged.](column-check.svg)
@@ -43,6 +54,6 @@ Extra numbers and incorrect placement can both escape this metric. The example a
 
 In a separate PyTorch experiment, I fine-tuned Table Transformer using a dataset of 4,000 synthetic tables. On 45 evaluation crops, header accuracy rose from 82.6% to 88.5% while complete table matches fell from 18 to 16. I kept the original model as the default.
 
-**Project scope** · This case study includes aggregate results and a synthetic verification example. The application code, model weights and original documents remain private.
+**Project scope** · This case study includes aggregate results and a synthetic verification example. The remaining application code, model weights and original documents stay private.
 
 [More projects by Amish Nair](https://github.com/AMISH2305)
