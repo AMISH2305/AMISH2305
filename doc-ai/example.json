@@ -1,0 +1,142 @@
+{
+  "description": "Synthetic financial table. Units are arbitrary. Rows exclude the header. Coordinates use PDF points from the top left. Only numeric cells are scored.",
+  "columns": [
+    "Item",
+    "2024",
+    "2025"
+  ],
+  "source": [
+    [
+      "Revenue",
+      "82,000",
+      "96,000"
+    ],
+    [
+      "Costs",
+      "42,000",
+      "57,000"
+    ],
+    [
+      "Gross profit",
+      "40,000",
+      "39,000"
+    ]
+  ],
+  "number_boxes": [
+    {
+      "value": "82,000",
+      "bounds": [
+        145,
+        30,
+        195,
+        40
+      ]
+    },
+    {
+      "value": "96,000",
+      "bounds": [
+        255,
+        30,
+        305,
+        40
+      ]
+    },
+    {
+      "value": "42,000",
+      "bounds": [
+        145,
+        50,
+        195,
+        60
+      ]
+    },
+    {
+      "value": "57,000",
+      "bounds": [
+        255,
+        50,
+        305,
+        60
+      ]
+    },
+    {
+      "value": "40,000",
+      "bounds": [
+        145,
+        70,
+        195,
+        80
+      ]
+    },
+    {
+      "value": "39,000",
+      "bounds": [
+        255,
+        70,
+        305,
+        80
+      ]
+    }
+  ],
+  "cases": [
+    {
+      "case": "control",
+      "extraction": [
+        [
+          "Revenue",
+          "82,000",
+          "96,000"
+        ],
+        [
+          "Costs",
+          "42,000",
+          "57,000"
+        ],
+        [
+          "Gross profit",
+          "40,000",
+          "39,000"
+        ]
+      ],
+      "number_recall": 1.0,
+      "matched_numbers": 6,
+      "position_flags": []
+    },
+    {
+      "case": "swapped_costs",
+      "extraction": [
+        [
+          "Revenue",
+          "82,000",
+          "96,000"
+        ],
+        [
+          "Costs",
+          "57,000",
+          "42,000"
+        ],
+        [
+          "Gross profit",
+          "40,000",
+          "39,000"
+        ]
+      ],
+      "number_recall": 1.0,
+      "matched_numbers": 6,
+      "position_flags": [
+        {
+          "line_item": "Costs",
+          "year": "2024",
+          "value": "57,000",
+          "axis": "column"
+        },
+        {
+          "line_item": "Costs",
+          "year": "2025",
+          "value": "42,000",
+          "axis": "column"
+        }
+      ]
+    }
+  ]
+}
