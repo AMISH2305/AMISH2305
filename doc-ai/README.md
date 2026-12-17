@@ -4,11 +4,11 @@ I built Doc AI for a common accounting task. Someone has to turn tables in a fin
 
 ## Run the open-source verifier
 
-I released the [Python verifier](https://github.com/AMISH2305/AMISH2305/tree/doc-ai-verifier) under Apache 2.0. Try the example locally with Python 3.10 or newer. It uses the standard library and synthetic data.
+I released the [Python verifier](https://github.com/AMISH2305/Doc_AI) under Apache 2.0. Try the example locally with Python 3.10 or newer. It uses the standard library and synthetic data.
 
 ```sh
-git clone --single-branch --branch doc-ai-verifier https://github.com/AMISH2305/AMISH2305.git Doc-AI
-cd Doc-AI
+git clone https://github.com/AMISH2305/Doc_AI.git
+cd Doc_AI
 python3 -m docai_verify examples/swapped.json
 python3 -m unittest discover -s tests
 ```

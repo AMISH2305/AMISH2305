@@ -6,7 +6,7 @@ At PickMyTrade, I built the website and backend for [Tradelyze](https://tradelyz
 
 ## Doc AI · Financial tables from PDF to Excel
 
-**[Run the open-source number verifier](https://github.com/AMISH2305/AMISH2305/tree/doc-ai-verifier)** · Python · 23 tests · Apache 2.0
+**[Run the open-source number verifier](https://github.com/AMISH2305/Doc_AI)** · Python · 23 tests · Apache 2.0
 
 I built Doc AI to turn financial reports into spreadsheets. In this synthetic test, all six amounts match the source, but the costs for two years have traded places. My verifier uses each amount’s position on the page to flag both cells.
 
